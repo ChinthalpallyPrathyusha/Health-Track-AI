@@ -1,5 +1,5 @@
 const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:5000/api'
+  import.meta.env.VITE_API_BASE_URL || '/api'
 
 export class ApiError extends Error {
   constructor(message, status = 500, data = null) {
