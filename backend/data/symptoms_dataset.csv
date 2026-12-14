@@ -1,0 +1,481 @@
+record_id,symptoms,condition,is_synthetic
+1,Abdominal pain;Diarrhea;Dizziness;Vomiting,Food Poisoning,True
+2,Cold;Cough;Headache;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+3,Chest discomfort;Chills;Fatigue;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+4,Body pain;Chills;Fatigue;Headache;Joint pain,Viral Fever,True
+5,Abdominal pain;Diarrhea;Fatigue;Fever;Loss of appetite;Nausea;Vomiting,Gastroenteritis,True
+6,Abdominal pain;Back pain;Fever;Frequent urination;Weakness,Urinary Tract Infection,True
+7,Chest discomfort;Cough;Fatigue;Fever;Shortness of breath,Bronchitis,True
+8,Cold;Cough;Fever;Nasal congestion;Sore throat,Common Cold,True
+9,Dizziness;Eye irritation;Headache;Light sensitivity;Nausea,Migraine,True
+10,Abdominal pain;Bloating;Cough;Heartburn,Acid Reflux,True
+11,Body pain;Chills;Fatigue;Fever;Joint pain,Influenza,True
+12,Body pain;Fatigue;Fever;Headache;Loss of appetite;Muscle pain,Viral Fever,True
+13,Dizziness;Eye irritation;Fatigue;Headache;Light sensitivity;Nausea;Weakness,Migraine,True
+14,Eye irritation;Skin rash;Sneezing,Allergy,True
+15,Chills;Diarrhea;Fatigue;Nausea;Vomiting,Gastroenteritis,True
+16,Cough;Fever;Headache;Nasal congestion;Sneezing,Common Cold,True
+17,Abdominal pain;Diarrhea;Fever;Nausea;Vomiting,Gastroenteritis,True
+18,Dizziness;Eye irritation;Fatigue;Light sensitivity;Nausea;Vomiting,Migraine,True
+19,Body pain;Cough;Fatigue;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+20,Cough;Eye irritation;Itching;Shortness of breath;Sneezing,Allergy,True
+21,Cough;Eye irritation;Fatigue;Itching;Nasal congestion,Allergy,True
+22,Back pain;Eye irritation;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+23,Cold;Fatigue;Headache;Sore throat,Sinusitis,True
+24,Back pain;Dizziness;Eye irritation;Headache;Muscle pain,Tension Headache,True
+25,Chills;Fatigue;Fever;Headache;Joint pain;Muscle pain;Weakness,Viral Fever,True
+26,Cold;Fever;Headache;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+27,Bloating;Diarrhea;Nausea,Gastroenteritis,True
+28,Abdominal pain;Bloating;Vomiting,Gastroenteritis,True
+29,Headache;Nasal congestion;Sneezing,Common Cold,True
+30,Chills;Muscle pain;Sore throat;Weakness,Influenza,True
+31,Body pain;Chills;Fatigue;Loss of appetite;Weakness,Viral Fever,True
+32,Back pain;Eye irritation;Headache;Muscle pain;Weakness,Tension Headache,True
+33,Fatigue;Itching;Nasal congestion;Runny nose;Sneezing,Allergy,True
+34,Abdominal pain;Chills;Dizziness;Vomiting;Weakness,Food Poisoning,True
+35,Body pain;Chest discomfort;Cough;Fatigue;Sore throat,Bronchitis,True
+36,Cough;Joint pain;Muscle pain,Influenza,True
+37,Cough;Fever;Headache;Joint pain;Sore throat,Influenza,True
+38,Chills;Cough;Fatigue;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+39,Dizziness;Headache;Muscle pain;Weakness,Tension Headache,True
+40,Abdominal pain;Bloating;Loss of appetite,Acid Reflux,True
+41,Eye irritation;Headache;Muscle pain,Tension Headache,True
+42,Back pain;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+43,Body pain;Cough;Headache;Joint pain;Loss of appetite;Muscle pain,Influenza,True
+44,Cold;Fever;Nasal congestion;Sneezing;Sore throat,Common Cold,True
+45,Chills;Fatigue;Headache;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+46,Body pain;Chest discomfort;Cough;Fever;Nasal congestion,Bronchitis,True
+47,Abdominal pain;Back pain;Fatigue;Fever,Urinary Tract Infection,True
+48,Chest discomfort;Cough;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+49,Chills;Fatigue;Fever;Joint pain;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+50,Cold;Fatigue;Headache;Runny nose,Sinusitis,True
+51,Abdominal pain;Bloating;Heartburn;Sore throat,Acid Reflux,True
+52,Body pain;Fatigue;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+53,Abdominal pain;Nausea;Weakness,Food Poisoning,True
+54,Body pain;Fatigue;Headache;Joint pain;Loss of appetite,Viral Fever,True
+55,Cough;Nasal congestion;Sore throat,Common Cold,True
+56,Cold;Fatigue;Headache;Sore throat,Common Cold,True
+57,Dizziness;Eye irritation;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+58,Body pain;Chills;Fatigue;Headache;Muscle pain;Sore throat;Weakness,Influenza,True
+59,Chills;Fatigue;Headache;Loss of appetite;Muscle pain,Viral Fever,True
+60,Abdominal pain;Fever;Nausea,Gastroenteritis,True
+61,Dizziness;Fatigue;Muscle pain,Tension Headache,True
+62,Body pain;Chills;Headache;Weakness,Viral Fever,True
+63,Dizziness;Eye irritation;Fatigue;Light sensitivity;Nausea;Vomiting,Migraine,True
+64,Dizziness;Headache;Light sensitivity;Nausea;Weakness,Migraine,True
+65,Abdominal pain;Fatigue;Fever;Frequent urination,Urinary Tract Infection,True
+66,Fatigue;Headache;Light sensitivity;Weakness,Migraine,True
+67,Fatigue;Fever;Joint pain;Muscle pain,Viral Fever,True
+68,Cold;Fatigue;Fever;Headache;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+69,Fatigue;Headache;Runny nose,Sinusitis,True
+70,Chest discomfort;Chills;Cough;Fatigue;Fever,Bronchitis,True
+71,Abdominal pain;Back pain;Fatigue;Frequent urination;Weakness,Urinary Tract Infection,True
+72,Abdominal pain;Chills;Nausea;Vomiting;Weakness,Food Poisoning,True
+73,Abdominal pain;Bloating;Chest discomfort;Sore throat,Acid Reflux,True
+74,Abdominal pain;Bloating;Vomiting;Weakness,Gastroenteritis,True
+75,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn;Loss of appetite;Nausea,Acid Reflux,True
+76,Fatigue;Muscle pain;Weakness,Tension Headache,True
+77,Body pain;Muscle pain;Skin rash;Weakness,Viral Fever,True
+78,Bloating;Chest discomfort;Loss of appetite;Nausea,Acid Reflux,True
+79,Bloating;Diarrhea;Loss of appetite;Nausea;Weakness,Gastroenteritis,True
+80,Body pain;Chills;Headache;Joint pain;Muscle pain,Influenza,True
+81,Diarrhea;Dizziness;Loss of appetite;Nausea;Weakness,Food Poisoning,True
+82,Cough;Eye irritation;Fatigue;Itching;Nasal congestion;Runny nose;Sneezing,Allergy,True
+83,Body pain;Fever;Loss of appetite,Viral Fever,True
+84,Cold;Fever;Sneezing;Sore throat,Common Cold,True
+85,Abdominal pain;Chills;Diarrhea,Gastroenteritis,True
+86,Cold;Cough;Nasal congestion;Sore throat,Common Cold,True
+87,Abdominal pain;Bloating;Chest discomfort;Heartburn;Loss of appetite;Sore throat,Acid Reflux,True
+88,Back pain;Fatigue;Fever;Frequent urination;Nausea,Urinary Tract Infection,True
+89,Body pain;Chest discomfort;Chills;Fatigue;Sore throat,Bronchitis,True
+90,Back pain;Frequent urination;Weakness,Urinary Tract Infection,True
+91,Cough;Eye irritation;Itching;Runny nose;Shortness of breath;Sneezing,Allergy,True
+92,Fatigue;Fever;Headache;Skin rash,Viral Fever,True
+93,Cough;Eye irritation;Nasal congestion;Runny nose;Shortness of breath,Allergy,True
+94,Dizziness;Headache;Light sensitivity;Weakness,Migraine,True
+95,Cold;Fever;Headache;Nasal congestion;Runny nose,Sinusitis,True
+96,Back pain;Dizziness;Eye irritation;Fatigue;Muscle pain,Tension Headache,True
+97,Abdominal pain;Cough;Heartburn;Loss of appetite;Sore throat,Acid Reflux,True
+98,Chest discomfort;Cough;Fatigue;Nasal congestion;Shortness of breath,Bronchitis,True
+99,Dizziness;Eye irritation;Headache;Light sensitivity;Nausea;Vomiting;Weakness,Migraine,True
+100,Cough;Eye irritation;Fatigue;Itching,Allergy,True
+101,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn;Loss of appetite,Acid Reflux,True
+102,Diarrhea;Loss of appetite;Vomiting,Gastroenteritis,True
+103,Body pain;Chest discomfort;Shortness of breath,Bronchitis,True
+104,Body pain;Chills;Joint pain,Influenza,True
+105,Chills;Fever;Loss of appetite;Muscle pain;Weakness,Viral Fever,True
+106,Cold;Eye irritation;Headache,Sinusitis,True
+107,Cold;Eye irritation;Headache;Nasal congestion;Runny nose;Sore throat,Common Cold,True
+108,Fatigue;Headache;Nausea;Weakness,Migraine,True
+109,Abdominal pain;Back pain;Fever;Frequent urination;Weakness,Urinary Tract Infection,True
+110,Cough;Eye irritation;Itching;Runny nose;Skin rash;Sneezing,Allergy,True
+111,Cold;Fatigue;Fever;Headache;Runny nose,Sinusitis,True
+112,Chills;Fever;Loss of appetite;Weakness,Viral Fever,True
+113,Itching;Runny nose;Shortness of breath;Skin rash;Sneezing,Allergy,True
+114,Cold;Fatigue;Fever;Headache;Nasal congestion;Runny nose,Sinusitis,True
+115,Dizziness;Eye irritation;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+116,Abdominal pain;Diarrhea;Dizziness;Fever;Nausea;Weakness,Food Poisoning,True
+117,Bloating;Chest discomfort;Loss of appetite;Nausea,Acid Reflux,True
+118,Body pain;Chest discomfort;Cough;Fatigue;Fever;Shortness of breath,Bronchitis,True
+119,Eye irritation;Light sensitivity;Nausea;Weakness,Migraine,True
+120,Cough;Fatigue;Fever;Joint pain,Influenza,True
+121,Body pain;Chills;Cough;Loss of appetite,Influenza,True
+122,Back pain;Fatigue;Headache,Tension Headache,True
+123,Fatigue;Fever;Joint pain;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+124,Cold;Cough;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+125,Eye irritation;Fatigue;Itching;Runny nose;Shortness of breath;Sneezing,Allergy,True
+126,Cough;Eye irritation;Fatigue;Headache;Nasal congestion;Runny nose,Sinusitis,True
+127,Cold;Cough;Eye irritation;Headache;Nasal congestion;Sneezing;Sore throat,Common Cold,True
+128,Body pain;Chest discomfort;Cough;Fatigue;Nasal congestion;Shortness of breath,Bronchitis,True
+129,Chills;Cough;Headache,Influenza,True
+130,Dizziness;Eye irritation;Fatigue;Headache;Vomiting,Migraine,True
+131,Back pain;Headache;Muscle pain;Weakness,Tension Headache,True
+132,Body pain;Chills;Cough;Joint pain;Loss of appetite;Weakness,Influenza,True
+133,Abdominal pain;Back pain;Chills;Fever;Frequent urination;Nausea,Urinary Tract Infection,True
+134,Abdominal pain;Diarrhea;Fatigue;Fever;Nausea;Vomiting;Weakness,Gastroenteritis,True
+135,Bloating;Diarrhea;Loss of appetite;Nausea;Vomiting,Gastroenteritis,True
+136,Back pain;Dizziness;Fatigue;Headache;Muscle pain,Tension Headache,True
+137,Eye irritation;Headache;Nausea;Vomiting,Migraine,True
+138,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn;Loss of appetite;Nausea,Acid Reflux,True
+139,Cold;Eye irritation;Fever;Sore throat,Common Cold,True
+140,Abdominal pain;Diarrhea;Fatigue;Fever;Nausea;Vomiting,Gastroenteritis,True
+141,Chest discomfort;Chills;Cough;Fatigue;Shortness of breath;Sore throat,Bronchitis,True
+142,Cold;Cough;Fever;Headache;Nasal congestion;Runny nose,Sinusitis,True
+143,Abdominal pain;Chills;Diarrhea;Dizziness;Weakness,Food Poisoning,True
+144,Back pain;Dizziness;Fatigue;Headache;Weakness,Tension Headache,True
+145,Abdominal pain;Back pain;Frequent urination;Weakness,Urinary Tract Infection,True
+146,Abdominal pain;Back pain;Fever;Frequent urination,Urinary Tract Infection,True
+147,Dizziness;Eye irritation;Fatigue;Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+148,Abdominal pain;Back pain;Fever;Frequent urination;Nausea;Weakness,Urinary Tract Infection,True
+149,Cold;Eye irritation;Fever;Nasal congestion;Sneezing;Sore throat,Common Cold,True
+150,Abdominal pain;Loss of appetite;Nausea;Vomiting,Gastroenteritis,True
+151,Fatigue;Itching;Skin rash;Sneezing,Allergy,True
+152,Cold;Cough;Sore throat,Common Cold,True
+153,Cough;Eye irritation;Fever;Headache;Runny nose,Sinusitis,True
+154,Cold;Cough;Eye irritation;Fatigue;Headache;Nasal congestion;Runny nose,Sinusitis,True
+155,Dizziness;Eye irritation;Fatigue;Muscle pain;Weakness,Tension Headache,True
+156,Abdominal pain;Chest discomfort;Heartburn;Nausea,Acid Reflux,True
+157,Dizziness;Nausea;Vomiting,Migraine,True
+158,Eye irritation;Fatigue;Headache,Tension Headache,True
+159,Cold;Cough;Headache;Nasal congestion;Runny nose,Sinusitis,True
+160,Fever;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+161,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn;Nausea;Sore throat,Acid Reflux,True
+162,Chest discomfort;Shortness of breath;Sore throat,Bronchitis,True
+163,Abdominal pain;Heartburn;Loss of appetite,Acid Reflux,True
+164,Cold;Fatigue;Fever;Headache;Nasal congestion;Sore throat,Sinusitis,True
+165,Eye irritation;Runny nose;Sore throat,Common Cold,True
+166,Abdominal pain;Fever;Nausea;Vomiting,Gastroenteritis,True
+167,Eye irritation;Itching;Runny nose;Skin rash;Sneezing,Allergy,True
+168,Abdominal pain;Back pain;Chills;Fatigue;Fever;Frequent urination,Urinary Tract Infection,True
+169,Chills;Diarrhea;Dizziness;Fever;Nausea;Vomiting,Food Poisoning,True
+170,Abdominal pain;Back pain;Fatigue;Fever;Frequent urination,Urinary Tract Infection,True
+171,Fatigue;Sneezing;Sore throat,Common Cold,True
+172,Cough;Eye irritation;Fever;Headache;Runny nose,Sinusitis,True
+173,Abdominal pain;Bloating;Chills;Nausea;Vomiting,Gastroenteritis,True
+174,Body pain;Chills;Fatigue;Fever;Joint pain;Muscle pain;Skin rash,Viral Fever,True
+175,Back pain;Chills;Frequent urination,Urinary Tract Infection,True
+176,Cough;Eye irritation;Fatigue;Runny nose;Skin rash;Sneezing,Allergy,True
+177,Body pain;Chills;Cough;Fatigue;Shortness of breath;Sore throat,Bronchitis,True
+178,Cough;Fever;Headache;Nasal congestion;Runny nose,Sinusitis,True
+179,Cold;Eye irritation;Sneezing,Common Cold,True
+180,Abdominal pain;Diarrhea;Fever;Loss of appetite;Nausea;Vomiting,Food Poisoning,True
+181,Cough;Eye irritation;Itching;Runny nose,Allergy,True
+182,Bloating;Chills;Diarrhea;Loss of appetite;Nausea;Vomiting,Gastroenteritis,True
+183,Abdominal pain;Bloating;Chills;Diarrhea;Vomiting;Weakness,Gastroenteritis,True
+184,Abdominal pain;Fever;Vomiting,Gastroenteritis,True
+185,Abdominal pain;Diarrhea;Fever;Loss of appetite;Nausea;Vomiting,Food Poisoning,True
+186,Back pain;Dizziness;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+187,Abdominal pain;Chest discomfort;Cough;Nausea,Acid Reflux,True
+188,Abdominal pain;Diarrhea;Fatigue;Nausea,Gastroenteritis,True
+189,Abdominal pain;Diarrhea;Dizziness;Nausea;Vomiting;Weakness,Food Poisoning,True
+190,Chills;Headache;Loss of appetite;Muscle pain;Weakness,Viral Fever,True
+191,Cough;Nasal congestion;Runny nose,Sinusitis,True
+192,Body pain;Chills;Fever;Headache;Joint pain;Sore throat,Influenza,True
+193,Chills;Fever;Headache;Loss of appetite;Sore throat,Influenza,True
+194,Chest discomfort;Cough;Fatigue;Shortness of breath;Sore throat,Bronchitis,True
+195,Dizziness;Eye irritation;Headache;Light sensitivity;Vomiting,Migraine,True
+196,Cough;Headache;Nasal congestion;Runny nose,Sinusitis,True
+197,Cough;Eye irritation;Itching;Nasal congestion;Runny nose,Allergy,True
+198,Diarrhea;Fever;Nausea,Food Poisoning,True
+199,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn;Loss of appetite;Sore throat,Acid Reflux,True
+200,Abdominal pain;Chills;Diarrhea;Dizziness;Nausea;Vomiting,Food Poisoning,True
+201,Chest discomfort;Chills;Cough;Fatigue,Bronchitis,True
+202,Eye irritation;Fatigue;Itching;Runny nose;Shortness of breath;Skin rash,Allergy,True
+203,Abdominal pain;Bloating;Chest discomfort;Cough;Sore throat,Acid Reflux,True
+204,Abdominal pain;Back pain;Chills;Fever,Urinary Tract Infection,True
+205,Abdominal pain;Bloating;Chills;Diarrhea;Weakness,Gastroenteritis,True
+206,Cold;Cough;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+207,Body pain;Chest discomfort;Chills;Cough;Nasal congestion;Shortness of breath,Bronchitis,True
+208,Chills;Fever;Loss of appetite;Muscle pain,Influenza,True
+209,Chills;Fatigue;Fever;Muscle pain;Weakness,Influenza,True
+210,Abdominal pain;Bloating;Chest discomfort;Nausea,Acid Reflux,True
+211,Back pain;Frequent urination;Weakness,Urinary Tract Infection,True
+212,Diarrhea;Fever;Loss of appetite;Nausea;Vomiting,Food Poisoning,True
+213,Body pain;Fatigue;Fever;Headache;Joint pain;Muscle pain,Viral Fever,True
+214,Eye irritation;Itching;Nasal congestion;Skin rash;Sneezing,Allergy,True
+215,Cold;Cough;Eye irritation;Fever;Nasal congestion;Runny nose,Sinusitis,True
+216,Eye irritation;Sneezing;Sore throat,Common Cold,True
+217,Cough;Eye irritation;Fatigue;Nasal congestion;Runny nose,Sinusitis,True
+218,Abdominal pain;Diarrhea;Fatigue;Fever;Nausea;Vomiting;Weakness,Gastroenteritis,True
+219,Dizziness;Eye irritation;Fatigue;Headache;Muscle pain,Tension Headache,True
+220,Fever;Nasal congestion;Runny nose;Sneezing,Common Cold,True
+221,Cough;Headache;Joint pain;Muscle pain,Influenza,True
+222,Cough;Eye irritation;Fatigue;Itching;Runny nose;Skin rash,Allergy,True
+223,Dizziness;Fatigue;Headache;Vomiting,Migraine,True
+224,Abdominal pain;Bloating;Chest discomfort;Heartburn;Loss of appetite;Sore throat,Acid Reflux,True
+225,Back pain;Dizziness;Fatigue;Headache;Muscle pain,Tension Headache,True
+226,Abdominal pain;Back pain;Fatigue;Frequent urination;Weakness,Urinary Tract Infection,True
+227,Dizziness;Fatigue;Headache;Light sensitivity;Nausea;Vomiting;Weakness,Migraine,True
+228,Dizziness;Eye irritation;Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+229,Eye irritation;Runny nose;Skin rash,Allergy,True
+230,Body pain;Chest discomfort;Cough;Shortness of breath;Sore throat,Bronchitis,True
+231,Cold;Fatigue;Headache;Nasal congestion;Runny nose,Sinusitis,True
+232,Chest discomfort;Chills;Cough;Fatigue;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+233,Chills;Joint pain;Muscle pain;Skin rash;Weakness,Viral Fever,True
+234,Abdominal pain;Frequent urination;Nausea,Urinary Tract Infection,True
+235,Cough;Eye irritation;Fatigue;Itching;Runny nose;Shortness of breath,Allergy,True
+236,Abdominal pain;Back pain;Fatigue;Frequent urination;Nausea,Urinary Tract Infection,True
+237,Dizziness;Eye irritation;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+238,Abdominal pain;Chills;Diarrhea;Loss of appetite;Nausea;Vomiting;Weakness,Food Poisoning,True
+239,Dizziness;Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+240,Body pain;Cough;Fatigue;Shortness of breath;Sore throat,Bronchitis,True
+241,Abdominal pain;Diarrhea;Fever;Loss of appetite;Nausea;Vomiting;Weakness,Food Poisoning,True
+242,Body pain;Chills;Fever;Headache;Weakness,Viral Fever,True
+243,Back pain;Chills;Fatigue;Frequent urination;Nausea,Urinary Tract Infection,True
+244,Body pain;Fever;Loss of appetite;Skin rash,Viral Fever,True
+245,Cough;Fever;Headache;Loss of appetite,Influenza,True
+246,Cough;Eye irritation;Fatigue;Itching;Runny nose;Sneezing,Allergy,True
+247,Chills;Diarrhea;Dizziness;Loss of appetite;Vomiting,Food Poisoning,True
+248,Abdominal pain;Chills;Diarrhea;Fever;Loss of appetite;Nausea;Vomiting,Food Poisoning,True
+249,Back pain;Chills;Fatigue;Frequent urination,Urinary Tract Infection,True
+250,Body pain;Fatigue;Weakness,Influenza,True
+251,Dizziness;Eye irritation;Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+252,Chest discomfort;Cough;Fatigue;Shortness of breath;Sore throat,Bronchitis,True
+253,Eye irritation;Headache;Light sensitivity,Migraine,True
+254,Chills;Fever;Headache;Weakness,Viral Fever,True
+255,Abdominal pain;Cough;Heartburn;Sore throat,Acid Reflux,True
+256,Dizziness;Fatigue;Muscle pain,Tension Headache,True
+257,Eye irritation;Headache;Nasal congestion;Runny nose,Sinusitis,True
+258,Abdominal pain;Diarrhea;Fever;Nausea,Food Poisoning,True
+259,Fatigue;Headache;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+260,Eye irritation;Nasal congestion;Runny nose;Shortness of breath;Skin rash,Allergy,True
+261,Body pain;Chest discomfort;Cough;Fatigue;Shortness of breath,Bronchitis,True
+262,Cold;Cough;Nasal congestion,Common Cold,True
+263,Abdominal pain;Back pain;Fatigue;Frequent urination,Urinary Tract Infection,True
+264,Abdominal pain;Loss of appetite;Nausea,Food Poisoning,True
+265,Abdominal pain;Back pain;Frequent urination;Weakness,Urinary Tract Infection,True
+266,Cough;Eye irritation;Fatigue;Itching;Nasal congestion;Runny nose;Sneezing,Allergy,True
+267,Dizziness;Eye irritation;Light sensitivity;Nausea;Vomiting,Migraine,True
+268,Dizziness;Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+269,Bloating;Chills;Diarrhea;Fever;Nausea;Vomiting,Gastroenteritis,True
+270,Dizziness;Eye irritation;Light sensitivity;Vomiting,Migraine,True
+271,Abdominal pain;Chills;Diarrhea;Vomiting,Food Poisoning,True
+272,Abdominal pain;Chills;Diarrhea;Fatigue;Vomiting,Gastroenteritis,True
+273,Chills;Fever;Joint pain;Loss of appetite;Muscle pain,Viral Fever,True
+274,Cold;Cough;Fever;Headache;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+275,Eye irritation;Fatigue;Headache;Muscle pain,Tension Headache,True
+276,Abdominal pain;Diarrhea;Dizziness;Loss of appetite;Nausea;Vomiting;Weakness,Food Poisoning,True
+277,Dizziness;Headache;Nausea;Vomiting,Migraine,True
+278,Dizziness;Eye irritation;Fatigue;Headache;Weakness,Tension Headache,True
+279,Back pain;Fatigue;Headache;Muscle pain,Tension Headache,True
+280,Cold;Fatigue;Fever;Headache;Runny nose;Sneezing,Common Cold,True
+281,Eye irritation;Headache;Muscle pain,Tension Headache,True
+282,Abdominal pain;Chills;Nausea;Weakness,Gastroenteritis,True
+283,Chest discomfort;Chills;Cough;Fatigue,Bronchitis,True
+284,Chills;Fever;Joint pain;Weakness,Influenza,True
+285,Abdominal pain;Diarrhea;Dizziness;Nausea;Vomiting,Food Poisoning,True
+286,Back pain;Headache;Muscle pain;Weakness,Tension Headache,True
+287,Cold;Cough;Nasal congestion;Sneezing;Sore throat,Common Cold,True
+288,Cough;Fatigue;Nasal congestion;Sneezing;Sore throat,Common Cold,True
+289,Body pain;Chills;Fatigue;Headache;Muscle pain;Weakness,Viral Fever,True
+290,Cough;Eye irritation;Shortness of breath;Skin rash;Sneezing,Allergy,True
+291,Abdominal pain;Bloating;Chest discomfort;Heartburn;Loss of appetite;Sore throat,Acid Reflux,True
+292,Bloating;Cough;Heartburn;Loss of appetite;Nausea,Acid Reflux,True
+293,Abdominal pain;Fever;Frequent urination,Urinary Tract Infection,True
+294,Headache;Light sensitivity;Nausea;Weakness,Migraine,True
+295,Body pain;Chills;Fatigue;Fever;Joint pain;Muscle pain;Skin rash,Viral Fever,True
+296,Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+297,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn,Acid Reflux,True
+298,Abdominal pain;Back pain;Chills;Fatigue;Frequent urination,Urinary Tract Infection,True
+299,Body pain;Chills;Fever;Sore throat;Weakness,Influenza,True
+300,Body pain;Chills;Cough;Fatigue;Weakness,Influenza,True
+301,Body pain;Chills;Loss of appetite;Sore throat,Influenza,True
+302,Chills;Diarrhea;Loss of appetite;Vomiting,Food Poisoning,True
+303,Abdominal pain;Back pain;Chills;Fever;Frequent urination,Urinary Tract Infection,True
+304,Back pain;Eye irritation;Fatigue;Headache;Muscle pain,Tension Headache,True
+305,Back pain;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+306,Eye irritation;Fatigue;Muscle pain,Tension Headache,True
+307,Body pain;Fatigue;Joint pain;Skin rash,Viral Fever,True
+308,Abdominal pain;Chills;Diarrhea,Food Poisoning,True
+309,Cold;Fatigue;Nasal congestion;Sneezing,Common Cold,True
+310,Dizziness;Fatigue;Light sensitivity;Weakness,Migraine,True
+311,Chills;Skin rash;Weakness,Viral Fever,True
+312,Cough;Eye irritation;Itching;Nasal congestion;Runny nose;Skin rash;Sneezing,Allergy,True
+313,Eye irritation;Nasal congestion;Runny nose,Common Cold,True
+314,Eye irritation;Fever;Headache;Nasal congestion;Runny nose,Sinusitis,True
+315,Abdominal pain;Chills;Diarrhea;Loss of appetite;Nausea;Vomiting,Food Poisoning,True
+316,Bloating;Diarrhea;Nausea,Gastroenteritis,True
+317,Abdominal pain;Chills;Fatigue;Fever;Frequent urination,Urinary Tract Infection,True
+318,Bloating;Chest discomfort;Cough;Sore throat,Acid Reflux,True
+319,Fatigue;Loss of appetite;Muscle pain;Sore throat;Weakness,Influenza,True
+320,Body pain;Fever;Loss of appetite,Viral Fever,True
+321,Dizziness;Eye irritation;Fatigue;Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+322,Cold;Headache;Runny nose;Sneezing;Sore throat,Common Cold,True
+323,Fatigue;Muscle pain;Weakness,Tension Headache,True
+324,Abdominal pain;Chills;Fatigue;Frequent urination;Nausea,Urinary Tract Infection,True
+325,Dizziness;Eye irritation;Fatigue;Light sensitivity;Nausea,Migraine,True
+326,Chills;Fatigue;Headache;Joint pain;Weakness,Influenza,True
+327,Chills;Fatigue;Fever;Joint pain;Loss of appetite;Weakness,Viral Fever,True
+328,Cough;Eye irritation;Itching;Sneezing,Allergy,True
+329,Body pain;Chest discomfort;Cough;Fatigue;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+330,Body pain;Chest discomfort;Chills;Cough;Fatigue;Shortness of breath;Sore throat,Bronchitis,True
+331,Body pain;Fatigue;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+332,Eye irritation;Headache;Light sensitivity;Vomiting,Migraine,True
+333,Bloating;Diarrhea;Nausea,Gastroenteritis,True
+334,Cold;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+335,Abdominal pain;Back pain;Fever,Urinary Tract Infection,True
+336,Abdominal pain;Diarrhea;Dizziness;Loss of appetite;Nausea,Food Poisoning,True
+337,Abdominal pain;Diarrhea;Fatigue;Nausea;Vomiting,Gastroenteritis,True
+338,Body pain;Chills;Cough;Nasal congestion;Shortness of breath,Bronchitis,True
+339,Abdominal pain;Chills;Diarrhea;Nausea;Weakness,Food Poisoning,True
+340,Eye irritation;Fatigue;Headache;Light sensitivity;Nausea;Weakness,Migraine,True
+341,Chills;Cough;Fever;Sore throat;Weakness,Influenza,True
+342,Fatigue;Loss of appetite;Muscle pain,Influenza,True
+343,Body pain;Chills;Cough;Headache;Muscle pain;Weakness,Influenza,True
+344,Back pain;Eye irritation;Fatigue;Headache;Muscle pain,Tension Headache,True
+345,Body pain;Fatigue;Fever;Muscle pain;Weakness,Influenza,True
+346,Eye irritation;Fatigue;Headache;Nausea,Migraine,True
+347,Abdominal pain;Bloating;Heartburn;Loss of appetite;Nausea;Sore throat,Acid Reflux,True
+348,Body pain;Chest discomfort;Fatigue;Fever;Shortness of breath,Bronchitis,True
+349,Cough;Eye irritation;Nasal congestion;Runny nose;Shortness of breath;Sneezing,Allergy,True
+350,Abdominal pain;Diarrhea;Dizziness;Fever;Nausea;Vomiting;Weakness,Food Poisoning,True
+351,Abdominal pain;Loss of appetite;Vomiting,Gastroenteritis,True
+352,Chest discomfort;Fatigue;Nasal congestion;Sore throat,Bronchitis,True
+353,Abdominal pain;Bloating;Nausea,Acid Reflux,True
+354,Abdominal pain;Chills;Fatigue;Nausea;Vomiting;Weakness,Gastroenteritis,True
+355,Cough;Eye irritation;Fatigue;Runny nose;Skin rash;Sneezing,Allergy,True
+356,Chest discomfort;Cough;Fatigue;Fever;Shortness of breath;Sore throat,Bronchitis,True
+357,Abdominal pain;Heartburn;Sore throat,Acid Reflux,True
+358,Body pain;Cough;Joint pain;Loss of appetite;Weakness,Influenza,True
+359,Body pain;Fatigue;Fever;Headache;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+360,Abdominal pain;Diarrhea;Dizziness;Nausea;Vomiting,Food Poisoning,True
+361,Cough;Fatigue;Nasal congestion;Runny nose;Sneezing;Sore throat,Common Cold,True
+362,Eye irritation;Headache;Muscle pain;Weakness,Tension Headache,True
+363,Dizziness;Fatigue;Headache;Muscle pain,Tension Headache,True
+364,Cold;Cough;Eye irritation;Fever;Nasal congestion;Runny nose,Common Cold,True
+365,Abdominal pain;Diarrhea;Nausea;Vomiting;Weakness,Food Poisoning,True
+366,Fever;Headache;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+367,Cough;Fever;Loss of appetite;Muscle pain;Weakness,Influenza,True
+368,Cold;Eye irritation;Headache;Nasal congestion;Runny nose,Sinusitis,True
+369,Body pain;Cough;Weakness,Influenza,True
+370,Dizziness;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+371,Body pain;Cough;Fatigue;Fever;Joint pain,Influenza,True
+372,Abdominal pain;Diarrhea;Nausea;Vomiting;Weakness,Food Poisoning,True
+373,Abdominal pain;Back pain;Nausea,Urinary Tract Infection,True
+374,Body pain;Chills;Fatigue;Loss of appetite;Muscle pain,Viral Fever,True
+375,Abdominal pain;Fever;Loss of appetite;Nausea;Vomiting,Food Poisoning,True
+376,Cold;Eye irritation;Headache;Nasal congestion;Sore throat,Sinusitis,True
+377,Dizziness;Eye irritation;Headache;Light sensitivity;Nausea;Vomiting,Migraine,True
+378,Abdominal pain;Chills;Fatigue;Frequent urination,Urinary Tract Infection,True
+379,Fatigue;Joint pain;Muscle pain;Sore throat;Weakness,Influenza,True
+380,Eye irritation;Nasal congestion;Runny nose;Shortness of breath;Sneezing,Allergy,True
+381,Abdominal pain;Bloating;Heartburn;Nausea,Acid Reflux,True
+382,Body pain;Cough;Fever;Loss of appetite;Muscle pain;Weakness,Influenza,True
+383,Cough;Eye irritation;Fatigue;Nasal congestion;Sneezing,Common Cold,True
+384,Cold;Eye irritation;Fever;Runny nose;Sore throat,Sinusitis,True
+385,Back pain;Chills;Fatigue;Frequent urination;Nausea,Urinary Tract Infection,True
+386,Cough;Eye irritation;Fatigue;Itching;Nasal congestion;Runny nose;Sneezing,Allergy,True
+387,Cold;Cough;Eye irritation;Fatigue;Nasal congestion;Runny nose,Sinusitis,True
+388,Dizziness;Headache;Light sensitivity;Nausea;Vomiting;Weakness,Migraine,True
+389,Body pain;Cough;Fatigue;Fever;Headache;Loss of appetite;Weakness,Influenza,True
+390,Eye irritation;Itching;Nasal congestion;Shortness of breath;Skin rash,Allergy,True
+391,Abdominal pain;Heartburn;Nausea,Acid Reflux,True
+392,Bloating;Heartburn;Nausea,Acid Reflux,True
+393,Abdominal pain;Chills;Diarrhea;Fever;Loss of appetite,Gastroenteritis,True
+394,Chills;Fatigue;Fever;Muscle pain,Viral Fever,True
+395,Bloating;Chest discomfort;Heartburn;Loss of appetite;Nausea;Sore throat,Acid Reflux,True
+396,Fatigue;Nasal congestion;Runny nose;Sneezing;Sore throat,Common Cold,True
+397,Abdominal pain;Diarrhea;Fever;Nausea;Vomiting;Weakness,Gastroenteritis,True
+398,Chest discomfort;Cough;Fatigue;Fever;Nasal congestion;Shortness of breath,Bronchitis,True
+399,Fatigue;Fever;Loss of appetite;Skin rash;Weakness,Viral Fever,True
+400,Body pain;Fever;Joint pain;Loss of appetite,Viral Fever,True
+401,Abdominal pain;Bloating;Diarrhea;Fatigue;Vomiting,Gastroenteritis,True
+402,Cough;Headache;Nasal congestion;Runny nose,Sinusitis,True
+403,Dizziness;Eye irritation;Fatigue;Headache;Light sensitivity,Migraine,True
+404,Cold;Fatigue;Fever;Nasal congestion;Sneezing;Sore throat,Common Cold,True
+405,Abdominal pain;Chills;Dizziness;Nausea;Vomiting,Food Poisoning,True
+406,Cold;Eye irritation;Nasal congestion,Common Cold,True
+407,Body pain;Cough;Fatigue;Fever;Weakness,Influenza,True
+408,Back pain;Frequent urination;Nausea,Urinary Tract Infection,True
+409,Chills;Cough;Fatigue;Shortness of breath,Bronchitis,True
+410,Abdominal pain;Bloating;Chest discomfort;Heartburn;Loss of appetite;Sore throat,Acid Reflux,True
+411,Cold;Cough;Eye irritation;Fever;Headache;Nasal congestion;Runny nose,Sinusitis,True
+412,Abdominal pain;Bloating;Chest discomfort;Heartburn;Loss of appetite,Acid Reflux,True
+413,Dizziness;Fatigue;Headache;Light sensitivity;Nausea;Vomiting;Weakness,Migraine,True
+414,Abdominal pain;Bloating;Chest discomfort;Heartburn;Sore throat,Acid Reflux,True
+415,Chest discomfort;Cough;Heartburn;Nausea;Sore throat,Acid Reflux,True
+416,Cold;Cough;Fatigue;Fever;Nasal congestion;Runny nose,Sinusitis,True
+417,Dizziness;Fatigue;Headache;Muscle pain,Tension Headache,True
+418,Body pain;Chest discomfort;Cough;Fatigue;Shortness of breath,Bronchitis,True
+419,Abdominal pain;Diarrhea;Fever;Nausea;Vomiting,Food Poisoning,True
+420,Runny nose;Shortness of breath;Sneezing,Allergy,True
+421,Dizziness;Eye irritation;Fatigue;Muscle pain;Weakness,Tension Headache,True
+422,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn;Sore throat,Acid Reflux,True
+423,Eye irritation;Itching;Runny nose;Skin rash,Allergy,True
+424,Body pain;Chest discomfort;Cough;Fatigue;Shortness of breath;Sore throat,Bronchitis,True
+425,Back pain;Fatigue;Headache;Muscle pain;Weakness,Tension Headache,True
+426,Eye irritation;Fatigue;Itching;Nasal congestion;Runny nose;Skin rash;Sneezing,Allergy,True
+427,Dizziness;Eye irritation;Headache;Light sensitivity;Nausea;Vomiting;Weakness,Migraine,True
+428,Abdominal pain;Chills;Diarrhea;Fatigue;Fever;Vomiting,Gastroenteritis,True
+429,Cold;Fatigue;Headache;Runny nose;Sneezing;Sore throat,Common Cold,True
+430,Chills;Diarrhea;Dizziness;Vomiting;Weakness,Food Poisoning,True
+431,Abdominal pain;Back pain;Nausea,Urinary Tract Infection,True
+432,Chills;Cough;Fatigue;Joint pain,Influenza,True
+433,Abdominal pain;Diarrhea;Fatigue;Nausea;Vomiting;Weakness,Gastroenteritis,True
+434,Cough;Eye irritation;Fatigue;Nasal congestion;Runny nose,Allergy,True
+435,Chest discomfort;Chills;Cough;Fatigue;Fever;Shortness of breath,Bronchitis,True
+436,Abdominal pain;Chest discomfort;Cough;Heartburn;Nausea,Acid Reflux,True
+437,Cough;Itching;Runny nose;Sneezing,Allergy,True
+438,Abdominal pain;Chills;Diarrhea;Dizziness,Food Poisoning,True
+439,Cold;Cough;Eye irritation;Headache;Nasal congestion;Runny nose;Sneezing,Common Cold,True
+440,Abdominal pain;Diarrhea;Dizziness;Nausea;Vomiting;Weakness,Food Poisoning,True
+441,Abdominal pain;Fever;Frequent urination,Urinary Tract Infection,True
+442,Cold;Cough;Fever;Nasal congestion,Sinusitis,True
+443,Abdominal pain;Back pain;Fever;Frequent urination;Weakness,Urinary Tract Infection,True
+444,Abdominal pain;Back pain;Fever,Urinary Tract Infection,True
+445,Abdominal pain;Back pain;Chills;Nausea;Weakness,Urinary Tract Infection,True
+446,Eye irritation;Nasal congestion;Sneezing,Common Cold,True
+447,Fatigue;Fever;Headache;Weakness,Viral Fever,True
+448,Cold;Cough;Eye irritation;Runny nose,Sinusitis,True
+449,Chills;Fatigue;Fever;Muscle pain;Sore throat,Influenza,True
+450,Abdominal pain;Chills;Diarrhea;Fatigue;Fever;Nausea;Vomiting,Gastroenteritis,True
+451,Dizziness;Fatigue;Headache;Muscle pain,Tension Headache,True
+452,Cold;Eye irritation;Fatigue;Sneezing,Common Cold,True
+453,Chest discomfort;Chills;Cough;Fatigue;Fever;Shortness of breath,Bronchitis,True
+454,Cough;Eye irritation;Fatigue;Itching;Runny nose;Shortness of breath;Sneezing,Allergy,True
+455,Abdominal pain;Fatigue;Fever;Nausea;Vomiting;Weakness,Gastroenteritis,True
+456,Abdominal pain;Bloating;Heartburn;Loss of appetite;Nausea;Sore throat,Acid Reflux,True
+457,Abdominal pain;Chills;Diarrhea;Fever;Nausea;Vomiting;Weakness,Food Poisoning,True
+458,Eye irritation;Itching;Runny nose;Shortness of breath;Sneezing,Allergy,True
+459,Chills;Diarrhea;Fatigue;Nausea;Vomiting;Weakness,Gastroenteritis,True
+460,Dizziness;Headache;Nausea;Vomiting,Migraine,True
+461,Chills;Diarrhea;Nausea;Vomiting;Weakness,Food Poisoning,True
+462,Body pain;Fatigue;Joint pain;Weakness,Viral Fever,True
+463,Abdominal pain;Chest discomfort;Cough;Sore throat,Acid Reflux,True
+464,Abdominal pain;Bloating;Chest discomfort;Cough;Heartburn,Acid Reflux,True
+465,Fatigue;Nasal congestion;Shortness of breath;Sore throat,Bronchitis,True
+466,Eye irritation;Fatigue;Muscle pain,Tension Headache,True
+467,Cough;Eye irritation;Fatigue;Nasal congestion;Sneezing,Common Cold,True
+468,Abdominal pain;Back pain;Fatigue;Frequent urination;Weakness,Urinary Tract Infection,True
+469,Dizziness;Eye irritation;Fatigue;Headache;Light sensitivity;Nausea,Migraine,True
+470,Chills;Cough;Headache;Joint pain;Muscle pain;Sore throat,Influenza,True
+471,Abdominal pain;Chills;Diarrhea;Nausea;Weakness,Gastroenteritis,True
+472,Abdominal pain;Diarrhea;Fever;Nausea,Gastroenteritis,True
+473,Cold;Eye irritation;Fever;Headache;Nasal congestion;Runny nose;Sore throat,Sinusitis,True
+474,Cough;Eye irritation;Headache;Nasal congestion;Runny nose,Common Cold,True
+475,Fatigue;Runny nose;Shortness of breath;Sneezing,Allergy,True
+476,Cough;Fever;Headache;Nasal congestion;Sore throat,Common Cold,True
+477,Back pain;Chills;Frequent urination,Urinary Tract Infection,True
+478,Chest discomfort;Chills;Cough;Fatigue;Nasal congestion;Shortness of breath,Bronchitis,True
+479,Headache;Sneezing;Sore throat,Common Cold,True
+480,Cough;Eye irritation;Fever;Nasal congestion;Runny nose,Common Cold,True
