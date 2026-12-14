@@ -155,3 +155,33 @@ def test_save_retrieve_and_delete_history(client):
     missing_res = client.get(f"/api/history/{assessment_id}")
     assert missing_res.status_code == 404
     assert client.delete(f"/api/history/{assessment_id}").status_code == 404
+
+
+def test_unknown_api_route_returns_json_404(client):
+    res = client.get("/api/does-not-exist")
+    assert res.status_code == 404
+    assert res.get_json()["error"] == "Requested resource was not found."
+
+
+def test_serves_built_frontend_when_present(tmp_path):
+    dist_dir = tmp_path / "dist"
+    dist_dir.mkdir()
+    (dist_dir / "index.html").write_text("<html><body>HealthTrack UI</body></html>", encoding="utf-8")
+
+    unified_app = create_app(
+        {
+            "TESTING": True,
+            "DATABASE_PATH": str(tmp_path / "unified.db"),
+            "ML_ARTIFACTS_DIR": str(tmp_path / "missing"),
+            "FRONTEND_DIST_DIR": str(dist_dir),
+        }
+    )
+    test_client = unified_app.test_client()
+
+    root_res = test_client.get("/")
+    assert root_res.status_code == 200
+    assert b"HealthTrack UI" in root_res.data
+
+    api_404 = test_client.get("/api/nonexistent")
+    assert api_404.status_code == 404
+    assert api_404.get_json()["error"] == "Requested resource was not found."

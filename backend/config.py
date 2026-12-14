@@ -41,6 +41,11 @@ class Config:
     )
     DATASET_PATH = str(BASE_DIR / "data" / "symptoms_dataset.csv")
 
+    # Built frontend static directory (for unified single-service deployment)
+    FRONTEND_DIST_DIR = os.getenv(
+        "FRONTEND_DIST_DIR", str(ROOT_DIR / "frontend" / "dist")
+    )
+
     # Prediction thresholds
     INCONCLUSIVE_CONFIDENCE_THRESHOLD = float(
         os.getenv("INCONCLUSIVE_CONFIDENCE_THRESHOLD", "0.22")

@@ -1,7 +1,8 @@
 """Flask application factory for HealthTrack AI."""
 
 import logging
-from flask import Flask, jsonify
+from pathlib import Path
+from flask import Flask, jsonify, send_from_directory
 from flask_cors import CORS
 
 from config import Config
@@ -21,7 +22,7 @@ def create_app(config_override: dict | None = None) -> Flask:
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
     )
 
-    app = Flask(__name__)
+    app = Flask(__name__, static_folder=None)
     app.config.from_object(Config)
     if config_override:
         app.config.update(config_override)
@@ -43,6 +44,31 @@ def create_app(config_override: dict | None = None) -> Flask:
     app.register_blueprint(health_bp)
     app.register_blueprint(predict_bp)
     app.register_blueprint(history_bp)
+
+    dist_dir = Path(app.config.get("FRONTEND_DIST_DIR", ""))
+
+    @app.route("/", defaults={"path": ""})
+    @app.route("/<path:path>")
+    def serve_frontend(path: str):
+        """Serve the built React frontend when frontend/dist exists."""
+        if path == "api" or path.startswith("api/"):
+            return jsonify({"error": "Requested resource was not found."}), 404
+
+        if dist_dir.is_dir():
+            target = (dist_dir / path).resolve() if path else None
+            # Ensure resolved file stays inside dist_dir
+            if (
+                target is not None
+                and target.is_file()
+                and dist_dir.resolve() in target.parents
+            ):
+                return send_from_directory(str(dist_dir), path)
+
+            index_file = dist_dir / "index.html"
+            if index_file.is_file():
+                return send_from_directory(str(dist_dir), "index.html")
+
+        return jsonify({"error": "Requested resource was not found."}), 404
 
     @app.errorhandler(404)
     def handle_not_found(_err):
